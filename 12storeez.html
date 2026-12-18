@@ -232,6 +232,17 @@
     /* COVER */
     .cover { width: 100%; aspect-ratio: 1280 / 630; overflow: hidden; line-height: 0; position: relative; background: #fafafa; }
 
+    .cover-caption {
+      position: absolute;
+      left: 3.125%;
+      top: 11.746%;
+      font-family: 'Inter Tight', Arial, sans-serif;
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 1.3;
+      color: #9b9b9b;
+    }
+
     .cover-intro {
       position: absolute;
       width: 1px;
@@ -1665,6 +1676,7 @@
         padding: 24px var(--pad) 0;
         line-height: normal;
       }
+      .cover-caption { display: none; }
       .cover-intro {
         position: static;
         grid-area: 1 / 1;
@@ -1931,6 +1943,7 @@
 
 <!-- COVER -->
 <div class="cover">
+  <p class="cover-caption">12 STOREEZ</p>
   <div class="cover-intro">
     <h1>12 STOREEZ</h1>
     <p>Дизайн мобильного приложения</p>
