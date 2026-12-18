@@ -343,6 +343,21 @@
       display: flex; align-items: center; gap: 24px;
     }
     .context-block__label svg { flex-shrink: 0; }
+    @media (min-width: 769px) {
+      #about > .container > .context-block__label {
+        position: relative;
+        z-index: 1;
+        width: max-content;
+        height: 48px;
+      }
+      #context-body { margin-top: -48px; }
+      #context-body > .accordion-inner > .context-block {
+        min-height: 48px;
+        align-items: center;
+      }
+      #context-body .context-block__text--desktop { white-space: nowrap; }
+    }
+
     .context-block__text {
       font-family: 'Inter Tight', 'Inter', Arial, sans-serif;
       font-size: 16px; line-height: normal; font-weight: 500;
@@ -2037,20 +2052,15 @@
     <div class="accordion-body" id="context-body">
       <div class="accordion-inner">
 
-        <!-- Текст контекста (правая колонка через grid) -->
+        <!-- Контекст — Figma 2557:10057 -->
         <div class="context-block">
           <div></div>
-          <p class="context-block__text context-block__text--desktop" style="white-space:nowrap;">
-            12 STOREEZ — российский премиум бренд лаконичной одежды, обуви<br>
-            и аксессуаров вне времени, с фокусом на натуральные материалы. У бренда<br>
-            есть несколько цифровых каналов в онлайне, но нам предстояла работа<br>
-            над приложением<br>
-            Помимо основной задачи брифа, заказчик задался глобальным вопросом<br>
-            «Зачем приложение бренду?»
+          <p class="context-block__text context-block__text--desktop">
+            12 STOREEZ – российский премиальный бренд одежды, обуви и аксессуаров<br>
+            с фокусом на натуральные материалы
           </p>
           <p class="context-block__text context-block__text--mobile">
-            12 STOREEZ — российский премиум бренд лаконичной одежды, обуви и аксессуаров вне времени, с фокусом на натуральные материалы. У бренда есть несколько цифровых каналов в онлайне, но нам предстояла работа над приложением<br>
-            Помимо основной задачи брифа, заказчик задался глобальным вопросом «Зачем приложение бренду?»
+            12 STOREEZ – российский премиальный бренд одежды, обуви и аксессуаров с фокусом на натуральные материалы
           </p>
         </div>
 
