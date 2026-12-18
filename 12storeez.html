@@ -232,6 +232,14 @@
     /* COVER */
     .cover { width: 100%; aspect-ratio: 1280 / 630; overflow: hidden; line-height: 0; position: relative; background: #fafafa; }
 
+    .cover-intro {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+
     /* Chips: left 40/1280 = 3.125%, top 500/630 = 79.37% */
     .cover-chips-new {
       position: absolute;
@@ -1628,12 +1636,84 @@
     /* ── MOBILE ── */
     @media (max-width: 768px) {
       :root { --pad: 20px; }
-      .nav-inner { padding: 12px var(--pad); }
+      .nav-trigger { display: none; }
+      .nav {
+        right: auto;
+        width: 100vw;
+        transform: none;
+        pointer-events: auto;
+      }
+      .nav-inner { padding: 10px var(--pad); }
       .nav__logo-text { font-size: 24px; }
       .nav__logo-sub  { font-size: 12px; }
       .nav__center, .nav__resume { display: none; }
-      .nav__burger { display: flex; }
-      .cover { margin-top: 60px; }
+      .nav__burger { display: flex; width: 44px; height: 44px; }
+      .nav__mobile-menu {
+        inset: 0 auto auto 0;
+        width: 100vw;
+        height: 100dvh;
+      }
+
+      .cover {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: center;
+        row-gap: 24px;
+        aspect-ratio: auto;
+        margin-top: 64px;
+        padding: 24px var(--pad) 0;
+        line-height: normal;
+      }
+      .cover-intro {
+        position: static;
+        grid-area: 1 / 1;
+        width: auto;
+        height: auto;
+        overflow: visible;
+        clip-path: none;
+        font-family: 'Inter Tight', Arial, sans-serif;
+        color: #141414;
+      }
+      .cover-intro h1 {
+        font-size: clamp(36px, 8.5vw, 48px);
+        font-weight: 500;
+        line-height: 1.05;
+      }
+      .cover-intro p {
+        margin-top: 8px;
+        font-size: 16px;
+        line-height: 1.35;
+      }
+      .cover-logo-ring {
+        position: static;
+        grid-area: 1 / 2;
+        width: 56px;
+        margin-left: 12px;
+      }
+      .cover-mockup-wrap {
+        position: relative;
+        left: auto;
+        top: auto;
+        transform: none;
+        grid-area: 2 / 1 / 3 / -1;
+        justify-self: center;
+        width: clamp(176px, 51vw, 224px);
+        aspect-ratio: 220 / 481;
+        margin-block: 8px;
+      }
+      .cover-chips-new {
+        position: static;
+        grid-area: 3 / 1 / 4 / -1;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 7px;
+      }
+      .cover-chip-new {
+        border-color: #a5a5a4;
+        padding: 7px 6px;
+        font-size: 13px;
+        color: #5e5e5c;
+      }
 
       /* SECTION NAV */
       .section-nav {
@@ -1855,6 +1935,10 @@
 
 <!-- COVER -->
 <div class="cover">
+  <div class="cover-intro">
+    <h1>12 STOREEZ</h1>
+    <p>Дизайн мобильного приложения</p>
+  </div>
   <div class="cover-mockup-wrap">
     <div class="cover-mockup-inner">
       <div style="position:absolute;inset:0;border-radius:26px;overflow:hidden;">
@@ -1920,7 +2004,7 @@
     <span class="cover-chip-new">ux/ui</span>
     <span class="cover-chip-new">апрель – июль 2026</span>
   </div>
-  <img class="cover-logo-ring" src="assets/images/storeez-logo-ring.png" alt="12 STOREEZ" width="244" height="204">
+  <img class="cover-logo-ring" src="assets/images/storeez-logo-ring.png" alt="" width="244" height="204">
 </div>
 
 <!-- SECTION NAV -->
