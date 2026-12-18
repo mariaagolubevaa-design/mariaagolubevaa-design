@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="3.85853" height="4.03822" viewBox="0 0 3.85853 4.03822" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Camera">
+<g id="Ellipse 1">
+<ellipse cx="1.92926" cy="2.01911" rx="1.92926" ry="2.01911" fill="#0F0F0F"/>
+<mask id="stroke0_0_82" fill="white">
+<path d="M3.85853 2.01911C3.85853 3.13424 2.99477 4.03822 1.92926 4.03822C0.86376 4.03822 0 3.13424 0 2.01911C0 0.903987 0.86376 0 1.92926 0C2.99477 0 3.85853 0.903987 3.85853 2.01911Z"/>
+</mask>
+<ellipse cx="1.92926" cy="2.01911" rx="1.92926" ry="2.01911" stroke-width="0.618697" stroke="#151515" mask="url(#stroke0_0_82)"/>
+</g>
+<ellipse id="Ellipse 4" cx="1.7361" cy="2.48995" rx="0.450086" ry="0.470749" fill="#16181E"/>
+<ellipse id="Ellipse 3" cx="1.7361" cy="1.81688" rx="0.450086" ry="0.470749" fill="#0A0B0D"/>
+<ellipse id="Ellipse 2" opacity="0.6" cx="1.92899" cy="2.01896" rx="0.64298" ry="0.672837" fill="#1F2531"/>
+</g>
+</svg>

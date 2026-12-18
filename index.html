@@ -346,6 +346,23 @@
       transition: transform 0.3s ease;
     }
 
+    .anketa-cover-laptop {
+      position: absolute;
+      width: 100%;
+      aspect-ratio: 600 / 380;
+      left: 0;
+      top: calc(50% + 0.5px);
+      transform: translateY(-50%);
+      pointer-events: none;
+    }
+    .anketa-cover-laptop img { position: absolute; display: block; }
+    .anketa-cover-body { position: absolute; inset: 93.26% 0 0; overflow: hidden; }
+    .anketa-cover-body img { inset: -46.35% -0.72% -2.92% -1.2%; width: 101.92%; height: 149.27%; }
+    .anketa-cover-screen-body { left: 8.88%; top: 0.17%; width: 82.29%; height: 93.11%; }
+    .anketa-cover-screen { left: 10.24%; top: 2.62%; width: 79.53%; height: 85.36%; object-fit: cover; background: #f8f8f8; }
+    .anketa-cover-notch { left: 44.78%; top: 2.62%; width: 10.45%; height: 2.72%; }
+    .anketa-cover-camera { left: 49.69%; top: 2.92%; width: 0.64%; height: 1.06%; }
+
     .project-card:hover .project-card__thumb {
       transform: scale(1.03);
       transition: 0.3s ease;
@@ -1027,8 +1044,13 @@
     <!-- 4. Анкета для слабовидящих -->
     <a class="project-card reveal" href="hakaton.html">
       <div class="project-card__thumb" style="border-radius:0;">
-        <img src="assets/images/card-anketa.png" alt="Анкета для слабовидящих"
-          style="position:absolute;left:50%;top:-26px;transform:translateX(-50%);width:685px;height:506px;max-width:none;object-fit:cover;pointer-events:none;">
+        <div class="anketa-cover-laptop" role="img" aria-label="Анкета для слабовидящих на экране ноутбука">
+          <div class="anketa-cover-body"><img src="assets/images/anketa-cover-body.svg" alt=""></div>
+          <img class="anketa-cover-screen-body" src="assets/images/anketa-cover-screen-body.svg" alt="">
+          <img class="anketa-cover-screen" src="assets/images/anketa-cover-screen.png" alt="">
+          <img class="anketa-cover-notch" src="assets/images/anketa-cover-notch.svg" alt="">
+          <img class="anketa-cover-camera" src="assets/images/anketa-cover-camera.svg" alt="">
+        </div>
       </div>
       <div class="project-card__name">
         АНКЕТА ДЛЯ СЛАБОВИДЯЩИХ
