@@ -409,55 +409,40 @@
     .kano-link:visited { text-decoration: none; }
     .kano-link:focus { text-decoration: none; }
 
-    /* MY ROLE — Figma 1572:10047, 1200×839px */
+    /* MY ROLE — Figma 2557:10075, 1200×330px */
     .myrole-new {
-      position: relative; width: 100%; height: 839px;
+      position: relative; width: 100%; min-height: 330px;
     }
     .myrole-new__heading {
       position: absolute; left: 0; top: 0;
       font-family: 'Inter Tight', 'Inter', Arial, sans-serif;
-      font-size: 32px; font-weight: 500; line-height: normal;
+      font-size: 30px; font-weight: 500; line-height: normal;
       color: #141414; white-space: nowrap;
     }
     .myrole-new__list {
-      position: absolute; left: 600px; top: 25px; width: 600px;
+      position: absolute; left: 600px; top: 48px; width: 600px;
       display: flex; flex-direction: column; gap: 16px;
     }
     .myrole-new__item {
       display: flex; gap: 16px; align-items: flex-start; width: 100%;
     }
     .myrole-new__star {
-      width: 14px; height: 16px; flex-shrink: 0; display: block; margin-top: 1px;
+      width: 14px; height: 16px; flex-shrink: 0; display: block;
     }
     .myrole-new__item-text {
       font-family: 'Inter Tight', 'Inter', Arial, sans-serif;
-      font-size: 16px; font-weight: 500; line-height: normal;
-      color: #141414; margin: 0;
+      font-size: 16px; font-weight: 500; line-height: 1.3;
+      color: #000; margin: 0; width: 561px; max-width: 100%;
+    }
+    @media (min-width: 769px) {
+      .myrole-new__item:first-child .myrole-new__item-text,
+      .myrole-new__item:last-child .myrole-new__item-text { width: 511px; }
     }
     .myrole-new__photo-top {
       position: absolute; left: 0; top: 48px; width: 478px; height: 282px;
       overflow: hidden;
     }
     .myrole-new__photo-top img {
-      width: 100%; height: 100%; object-fit: cover; display: block;
-    }
-    .myrole-new__photos-row {
-      position: absolute; left: 0; top: 429px; width: 1200px; height: 410px;
-    }
-    .myrole-new__photo-bl {
-      position: absolute; left: 0; top: -67px; width: 478px; height: 477px;
-      overflow: hidden;
-    }
-    .myrole-new__photo-bl img {
-      position: absolute; left: 0; top: -31.26%;
-      width: 100%; height: 154.3%; max-width: none;
-    }
-    .myrole-new__photo-br {
-      position: absolute; left: 600px; top: calc(50% - 34px);
-      width: 600px; height: 400px;
-      transform: translateY(-50%); overflow: hidden;
-    }
-    .myrole-new__photo-br img {
       width: 100%; height: 100%; object-fit: cover; display: block;
     }
     .myrole-new__award {
@@ -1769,18 +1754,13 @@
       .dp-block__col-desc--desktop { display: none; }
       .dp-block__col-desc--mobile { display: block; }
       /* MY ROLE */
-      .myrole-new { position: static; height: auto; display: flex; flex-direction: column; gap: 20px; }
+      .myrole-new { position: static; min-height: 0; height: auto; display: flex; flex-direction: column; gap: 20px; }
       .myrole-new__heading { position: static; font-size: 22px; white-space: normal; }
       .myrole-new__list { position: static; width: 100%; left: auto; top: auto; }
-      .myrole-new__item-text { font-size: 15px; line-height: 1.4; }
+      .myrole-new__item-text { width: auto; min-width: 0; font-size: 15px; line-height: 1.4; }
       .myrole-new__item-text--desktop { display: none; }
       .myrole-new__item-text--mobile { display: block; }
       .myrole-new__photo-top { position: static; width: 100%; height: auto; aspect-ratio: 478/282; }
-      .myrole-new__photos-row { position: static; width: 100%; height: auto; display: flex; gap: 8px; top: auto; left: auto; }
-      .myrole-new__photo-bl { position: relative; flex: 1; aspect-ratio: 1/1; height: auto; top: auto; width: auto; }
-      .myrole-new__photo-bl img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: 100%; top: 0; left: 0; object-fit: cover; }
-      .myrole-new__photo-br { position: relative; flex: 1; aspect-ratio: 1/1; height: auto; top: auto; left: auto; transform: none; width: auto; overflow: hidden; }
-      .myrole-new__photo-br img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
       /* ── DESK RESEARCH ── */
       .desk-research {
@@ -2209,54 +2189,29 @@
 
     <div style="height:96px;"></div>
 
-    <!-- My role — Figma 1572:10047 -->
+    <!-- My role — Figma 2557:10075 -->
     <div class="myrole-new reveal">
       <div class="myrole-new__heading">Моя роль</div>
-
       <div class="myrole-new__list">
         <div class="myrole-new__item">
-          <img class="myrole-new__star" src="assets/icons/myrole-star.svg" alt="">
-          <p class="myrole-new__item-text">Проводила кабинетные и глубинные исследования,</p>
+          <img class="myrole-new__star" src="assets/icons/myrole-star.svg" alt="" width="14" height="16">
+          <p class="myrole-new__item-text">Проводила качественные и количественные исследования: деск ресерч, глубинки, ЮТ текущего приложения, анализ CJM по 5LOK;</p>
         </div>
         <div class="myrole-new__item">
-          <img class="myrole-new__star" src="assets/icons/myrole-star.svg" alt="">
-          <p class="myrole-new__item-text">Проводила ЮТ текущего приложения 12 STOREEZ с упором на главную страницу для выявления болей пользователей,</p>
+          <img class="myrole-new__star" src="assets/icons/myrole-star.svg" alt="" width="14" height="16">
+          <p class="myrole-new__item-text">Развитие идеи и проработка макета главной, AI-аватара, как сидит, омниканального сервиса, виджета погоды и генерация инфографики;</p>
         </div>
         <div class="myrole-new__item">
-          <img class="myrole-new__star" src="assets/icons/myrole-star.svg" alt="">
-          <p class="myrole-new__item-text">Разложила текущее приложение на CJM по фреймворку 5LOK (гигиена, барьеры, нативность и т.д.),</p>
+          <img class="myrole-new__star" src="assets/icons/myrole-star.svg" alt="" width="14" height="16">
+          <p class="myrole-new__item-text">Визуальная концепция презентации для питчинга и защита решений</p>
         </div>
         <div class="myrole-new__item">
-          <img class="myrole-new__star" src="assets/icons/myrole-star.svg" alt="">
-          <p class="myrole-new__item-text myrole-new__item-text--desktop">Генерировала инфографику и видео для презентации<br>в Nano Banana, ChatGPT и Kling,</p>
-          <p class="myrole-new__item-text myrole-new__item-text--mobile">Генерировала инфографику и видео для презентации в Nano Banana, ChatGPT и Kling,</p>
-        </div>
-        <div class="myrole-new__item">
-          <img class="myrole-new__star" src="assets/icons/myrole-star.svg" alt="">
-          <p class="myrole-new__item-text myrole-new__item-text--desktop">Разрабатывала визуальный концепт финальной презентации и питчила<br>на всех этапах,</p>
-          <p class="myrole-new__item-text myrole-new__item-text--mobile">Разрабатывала визуальный концепт финальной презентации и питчила на всех этапах,</p>
-        </div>
-        <div class="myrole-new__item">
-          <img class="myrole-new__star" src="assets/icons/myrole-star.svg" alt="">
-          <p class="myrole-new__item-text">Экраны</p>
-        </div>
-        <div class="myrole-new__item">
-          <img class="myrole-new__star" src="assets/icons/myrole-star.svg" alt="">
+          <img class="myrole-new__star" src="assets/icons/myrole-star.svg" alt="" width="14" height="16">
           <p class="myrole-new__item-text">Проводила ЮТ и обрабатывала обратную связь</p>
         </div>
       </div>
-
       <div class="myrole-new__photo-top">
-        <img src="assets/images/myrole-main.png" alt="Финальный питчинг">
-      </div>
-
-      <div class="myrole-new__photos-row">
-        <div class="myrole-new__photo-bl">
-          <img src="assets/images/myrole-photo1.png" alt="Финальный питчинг — команда">
-        </div>
-        <div class="myrole-new__photo-br">
-          <img src="assets/images/myrole-photo2.png" alt="Финальный питчинг — выступление">
-        </div>
+        <img src="assets/images/storeez-myrole-pitching.png" alt="Команда на финальном питчинге" width="478" height="282">
       </div>
     </div>
 
