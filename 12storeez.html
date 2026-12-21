@@ -833,8 +833,6 @@
     .ut-insights-block__phone.is-clickable:hover .ut-ins-pulse.visible { opacity: 0; }
     /* Второй экран слайда 1: кружок у иконки закрытия (верхний левый) */
     .ut-ins-pulse--screen1b { left: 5.2%; top: 10.4%; }
-    /* Слайд 4 — мокап скрыт */
-    .ut-insights-block__phone.is-slide4 { display:none; }
     .ut-ins-pulse__core,
     .ut-ins-pulse__wave {
       position: absolute;
@@ -5289,7 +5287,6 @@ farfetch)</p>
       if (photo2) photo2.classList.toggle('is-active', current === 1);
       if (insightsPhone) insightsPhone.classList.toggle('is-clickable', current === 0);
       if (insightsPulse) insightsPulse.classList.toggle('visible', current === 0);
-      if (insightsPhone) insightsPhone.classList.toggle('is-slide4', current === 3);
     }
     prev.addEventListener('click', function () { goTo(current - 1); });
     next.addEventListener('click', function () { goTo(current + 1); });
