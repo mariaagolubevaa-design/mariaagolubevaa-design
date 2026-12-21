@@ -1897,6 +1897,69 @@
     br.br-xl { display: block; }
     .priori-nowrap { white-space: nowrap; overflow: visible; }
   }
+
+    .mobile-pan-hint { display: none; }
+    .mobile-pan, .mobile-canvas-width { display: contents; }
+    @media (max-width: 768px) {
+      section { padding: 48px 0; scroll-margin-top: 80px; }
+      #about { padding-top: 40px; }
+      #research, #design, #result { padding-top: 64px !important; }
+      .accordion-inner, .dr-inner, .container { min-width: 0; }
+      .accordion-inner > div[style="height:96px;"] { height: 48px !important; }
+      .dp-block__header { font-size: 26px; margin-bottom: 32px !important; }
+      .dr-toggle { max-width: 100%; text-align: left; }
+      .dr-toggle .text-frame__label { white-space: normal; }
+      .mobile-prose-row { display: flex !important; flex-direction: column !important; gap: 24px !important; margin-top: 48px !important; margin-bottom: 48px !important; }
+      .mobile-prose-row > div, .mobile-prose-row > span { width: 100% !important; min-width: 0; flex-shrink: 1 !important; }
+      .mobile-prose-row p, .mindsets-text__body { width: auto !important; white-space: normal !important; font-size: 16px !important; line-height: 1.4 !important; }
+      .mobile-prose-row br { display: none; }
+      #gl-body, #ut-body, #kano-body, #priori-body, #mindsets-text-body { width: 100% !important; }
+      #gl-body > .dr-inner > div:first-child { width: 100% !important; }
+      #gl-body > .dr-inner > .reveal:not(.mobile-canvas) { width: 100% !important; margin-left: 0 !important; padding: 0 !important; display: flex !important; flex-direction: column; gap: 20px; }
+      #gl-body > .dr-inner > .reveal:not(.mobile-canvas) > * { width: 100% !important; }
+      .ut-block__desc, .ut-block__item { position: static !important; width: 100% !important; margin-top: 24px; }
+      .ut-block__desc p, .ut-block__item-text { width: auto !important; line-height: 1.4; }
+      #ut-text-body .dr-inner > div { height: auto !important; }
+      .ut-block__photo { width: 100%; height: auto; aspect-ratio: 3/2; }
+      .ut-block__photo img { width: 100%; height: 100%; object-fit: cover; }
+      .ut-insights-block { width: 100%; height: auto; display: flex; flex-direction: column; gap: 28px; padding-bottom: 60px; }
+      .ut-insights-block__title { position: static; font-size: 24px; }
+      .ut-insights-block__slides { position: static; width: 100%; transform: none; min-height: 150px; }
+      .ut-insights__num { font-size: 32px; }
+      .ut-insights__text { font-size: 16px; line-height: 1.4; }
+      .ut-insights-block__phone { position: relative; left: auto; top: auto; width: 230px; height: 500px; transform: none; margin: 16px auto; }
+      .ut-insights-block__bezel { left: -5.9%; top: -2.57%; width: 111.8%; height: 105.3%; }
+      .ut-insights-block__nav { top: auto; bottom: 0; width: 44px; height: 44px; transform: none; }
+      .ut-insights-block__dots { top: auto; bottom: 16px; gap: 16px; }
+      #ut-insights-photo-2 { left: 50%; top: auto; bottom: 112px; transform: translateX(-50%); width: 220px; height: auto; }
+      #ut-insights-body > .dr-inner { padding-top: 24px !important; }
+      .mobile-pan { display: block; width: 100%; max-width: 100%; overflow-x: auto; overflow-y: hidden; margin: 24px 0 48px; padding: 12px 0 20px; overscroll-behavior-x: contain; }
+      .mobile-pan:focus-visible { outline: 2px solid #fa472d; outline-offset: 2px; }
+      .mobile-pan-hint { display: block; position: sticky; left: 0; width: calc(100vw - 40px); font-size: 13px; line-height: 1.4; color: #787877; margin-bottom: 24px; }
+      .mobile-canvas-width { display: block; width: var(--canvas-width); }
+      .mobile-canvas { width: 100% !important; margin-left: 0 !important; margin-right: 0 !important; margin-bottom: 0 !important; }
+      .mindsets-expanded-panel { max-width: calc(100vw - 32px); width: 1080px; height: min(80dvh, 552px); left: 16px; top: 10dvh; margin: 0; overflow: auto; }
+      #priori-frame { padding: 0 20px !important; margin-top: 24px !important; }
+      #gl-body > .dr-inner > div:last-child > div { width: 100% !important; }
+      #gl-body > .dr-inner > div:last-child p { white-space: normal !important; overflow-wrap: anywhere; }
+      #gl-body > .dr-inner > div:last-child svg { flex-shrink: 0; }
+      #research .reveal > div[style*="width:calc(100% + 80px)"] { width: 100% !important; margin-left: 0 !important; }
+      #research .reveal > div[style*="width:calc(100% + 80px)"] .cjm-expand-btn { right: 8px; }
+      #design-body > .accordion-inner > .mobile-prose-row:last-of-type { overflow-x: auto; }
+      #design-body > .accordion-inner > .mobile-prose-row:last-of-type > div { flex-shrink: 0 !important; }
+      #design-body > .accordion-inner > .mobile-pan .mobile-canvas > div:first-child { position: sticky !important; left: 0 !important; top: auto !important; display: flex !important; flex-direction: column; align-items: flex-start !important; gap: 12px; width: calc(100vw - 40px); }
+      #design-body > .accordion-inner > .mobile-pan .mobile-canvas > div:first-child > span { width: 100% !important; flex-basis: auto !important; white-space: normal !important; line-height: 1.4 !important; }
+      #design-body > .accordion-inner > .mobile-pan .mobile-canvas > div:first-child > span:first-child { font-size: 24px !important; }
+      #design-body > .accordion-inner > .mobile-pan .mobile-canvas > div:first-child > span:last-child { font-size: 16px !important; }
+      #gl-body > .dr-inner > .reveal:last-child span { white-space: normal !important; min-width: 0; line-height: 1.4 !important; }
+      #gl-body > .dr-inner > .reveal:last-child > div > div > div { flex-shrink: 0; }
+      .mobile-phone-pair { display: flex !important; flex-direction: column; align-items: center; gap: 40px !important; overflow: hidden; }
+      .mobile-phone-pair > div { flex-shrink: 0 !important; zoom: 0.7; }
+      .pagination { flex-direction: column; gap: 24px; padding: 32px 20px; }
+      .pagination__btn { font-size: 15px; white-space: normal; }
+      #result .context-block__label { display: flex; margin-bottom: 20px; }
+      #result .context-block__text { font-size: 16px; line-height: 1.4; }
+    }
   </style>
 </head>
 <body>
@@ -2732,7 +2795,7 @@
     </div></div><!-- /dr-inner /dr-body -->
 
     <!-- Глубинки -->
-    <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-top:96px;margin-bottom:96px;">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-top:96px;margin-bottom:96px;" class="mobile-prose-row">
     <button class="dr-toggle reveal" id="gl-toggle" aria-expanded="true" aria-controls="gl-body" style="width:auto;margin-bottom:0;flex-shrink:0;">
       <svg class="dr-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M17.657 16.243L19.071 14.829L12.001 7.757L4.929 14.829L6.343 16.243L12 10.586L17.657 16.243Z" fill="#141414"/></svg>
       <span class="text-frame__label">Глубинки</span>
@@ -2746,7 +2809,7 @@
       </div>
 
     <!-- Глубинки photo frame -->
-    <div class="reveal" style="position:relative;margin-top:48px;margin-left:-640px;width:1280px;height:630px;overflow:hidden;background:#fefefe;">
+    <div class="mobile-pan" tabindex="0" role="region" aria-label="Респонденты глубинных интервью"><p class="mobile-pan-hint">Листайте схему по горизонтали →</p><div class="mobile-canvas-width" style="--canvas-width:1280px;"><div class="mobile-canvas reveal" style="position:relative;margin-top:48px;margin-left:-640px;width:1280px;height:630px;overflow:hidden;background:#fefefe;">
       <!-- Background photo -->
       <img src="assets/images/glubin-photo.webp" alt="Глубинки — интервью" style="position:absolute;left:0;top:0;width:100%;height:auto;pointer-events:none;">
       <!-- 22 ИНТЕРВЬЮ -->
@@ -2776,7 +2839,7 @@
 (lamoda, oskelly,
 farfetch)</p>
       </div>
-    </div>
+    </div></div></div>
 
     <!-- Инсайты (inside Глубинки accordion) -->
     <div class="reveal" style="margin-top:48px;margin-left:-640px;width:1280px;padding:0 40px;box-sizing:border-box;display:flex;justify-content:space-between;align-items:flex-start;">
@@ -2809,7 +2872,7 @@ farfetch)</p>
     </div><!-- /gl flex wrapper -->
 
     <!-- ЮТ -->
-    <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;" class="mobile-prose-row">
 
       <!-- Левая колонка: toggle + текст (оба сворачиваются) -->
       <div style="width:576px;flex-shrink:0;">
@@ -2930,7 +2993,7 @@ farfetch)</p>
     </div>
 
     <!-- Майндсеты -->
-    <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:72px;margin-top:96px;">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:72px;margin-top:96px;" class="mobile-prose-row">
     <button class="dr-toggle reveal" id="mindsets-toggle" aria-expanded="true" aria-controls="mindsets-body mindsets-text-body" style="width:auto;margin-bottom:0;flex-shrink:0;">
       <svg class="dr-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M17.657 16.243L19.071 14.829L12.001 7.757L4.929 14.829L6.343 16.243L12 10.586L17.657 16.243Z" fill="#141414"/></svg>
       <span class="text-frame__label">Майндсеты</span>
@@ -2948,7 +3011,7 @@ farfetch)</p>
     <div class="dr-body" id="mindsets-body"><div class="dr-inner">
 
     <!-- Майндсеты диаграмма -->
-    <div class="mindsets-diagram reveal">
+    <div class="mobile-pan" tabindex="0" role="region" aria-label="Майндсеты"><p class="mobile-pan-hint">Листайте схему по горизонтали →</p><div class="mobile-canvas-width" style="--canvas-width:1200px;"><div class="mobile-canvas mindsets-diagram reveal">
       <!-- Оси координат -->
       <div class="mindsets-axis-h"></div>
       <div class="mindsets-axis-v"></div>
@@ -3156,14 +3219,14 @@ farfetch)</p>
           <p class="mindsets-expanded-insight__text" style="bottom:7px;width:246px;">Получает удовольствие от добавления в корзину</p>
         </div>
       </div>
-    </div>
+    </div></div></div>
 
     </div></div><!-- /dr-inner /dr-body (Майндсеты) -->
 
     <div style="height:96px;"></div>
 
     <!-- Количественный опрос по Кано -->
-    <div style="display:flex;justify-content:space-between;align-items:flex-start;" class="reveal">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;" class="mobile-prose-row reveal">
       <button class="dr-toggle" id="kano-toggle" aria-expanded="true" aria-controls="kano-body" style="width:auto;margin-bottom:0;flex-shrink:0;">
         <svg class="dr-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M17.657 16.243L19.071 14.829L12.001 7.757L4.929 14.829L6.343 16.243L12 10.586L17.657 16.243Z" fill="#141414"/></svg>
         <span class="text-frame__label">Количественный опрос по Кано</span>
@@ -3179,7 +3242,7 @@ farfetch)</p>
     <div style="height:48px;"></div>
 
     <!-- Приоритизация -->
-    <div style="display:flex;justify-content:space-between;align-items:flex-start;" class="reveal">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;" class="mobile-prose-row reveal">
       <button class="dr-toggle" id="priori-toggle" aria-expanded="true" aria-controls="priori-body" style="width:auto;margin-bottom:0;flex-shrink:0;">
         <svg class="dr-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M17.657 16.243L19.071 14.829L12.001 7.757L4.929 14.829L6.343 16.243L12 10.586L17.657 16.243Z" fill="#141414"/></svg>
         <span class="text-frame__label">Приоритизация</span>
@@ -3201,7 +3264,7 @@ farfetch)</p>
 
 <!-- Приоритизация frame (Figma 2454:18091, 1200×510px) -->
 <div id="priori-frame" style="max-width:1280px;margin:48px auto 0;padding:0 40px;">
-  <div style="position:relative;height:510px;overflow:hidden;">
+  <div class="mobile-pan" tabindex="0" role="region" aria-label="Приоритизация идей"><p class="mobile-pan-hint">Листайте схему по горизонтали →</p><div class="mobile-canvas-width" style="--canvas-width:1200px;"><div style="position:relative;height:510px;overflow:hidden;" class="mobile-canvas">
     <!-- «Главный экран» -->
     <span style="position:absolute;left:313px;top:287px;font-family:'Inter Tight',Arial,sans-serif;font-size:16px;font-weight:500;color:#141414;line-height:19px;white-space:nowrap;">Главный экран</span>
     <!-- «Приложение» -->
@@ -3256,7 +3319,7 @@ farfetch)</p>
       <img src="assets/images/badge-barcode.svg" alt="" style="position:absolute;left:32px;top:368px;width:210px;height:67px;display:block;max-width:none;">
     </div>
 
-  </div>
+  </div></div></div>
 </div>
 
 <!-- DESIGN -->
@@ -3278,7 +3341,7 @@ farfetch)</p>
     </div>
 
     <!-- Не цепляет главная — Figma 1777:14496, 1200×806px -->
-    <div class="reveal" style="position:relative;height:806px;margin-bottom:96px;">
+    <div class="mobile-pan" tabindex="0" role="region" aria-label="Демонстрация решения"><p class="mobile-pan-hint">Листайте схему по горизонтали →</p><div class="mobile-canvas-width" style="--canvas-width:1200px;"><div class="mobile-canvas reveal" style="position:relative;height:806px;margin-bottom:96px;">
       <!-- Заголовок (1768:14028): y=0 -->
       <div style="display:flex;align-items:baseline;">
         <span style="flex:0 0 50%;font-family:'Inter Tight','Inter',Arial,sans-serif;font-size:30px;font-weight:500;color:#141414;">Не цепляет главная</span>
@@ -3412,10 +3475,10 @@ farfetch)</p>
         observer.observe(phone);
       })();
       </script>
-    </div>
+    </div></div></div>
 
     <!-- Не знаю о полезных функциях — Figma 1777:14501, 1200×828px -->
-    <div class="reveal" style="position:relative;height:828px;margin-bottom:96px;">
+    <div class="mobile-pan" tabindex="0" role="region" aria-label="Демонстрация решения"><p class="mobile-pan-hint">Листайте схему по горизонтали →</p><div class="mobile-canvas-width" style="--canvas-width:1200px;"><div class="mobile-canvas reveal" style="position:relative;height:828px;margin-bottom:96px;">
       <!-- Заголовок (1572:10999): y=0, h=36px -->
       <div style="display:flex;align-items:center;gap:183px;">
         <span style="font-family:'Inter Tight','Inter',Arial,sans-serif;font-size:30px;font-weight:500;color:#141414;white-space:nowrap;">Не знаю о полезных функциях</span>
@@ -3441,10 +3504,10 @@ farfetch)</p>
       <img src="assets/images/storeez-servisy-mockup2.png" alt=""
            style="position:absolute;left:719.78px;top:82.58px;width:360px;height:737px;max-width:none;display:block;">
 
-    </div>
+    </div></div></div>
 
     <!-- А как это выглядит в жизни? — Figma 1777:14502 -->
-    <div class="reveal" style="position:relative;height:860px;margin-bottom:96px;">
+    <div class="mobile-pan" tabindex="0" role="region" aria-label="Демонстрация решения"><p class="mobile-pan-hint">Листайте схему по горизонтали →</p><div class="mobile-canvas-width" style="--canvas-width:1200px;"><div class="mobile-canvas reveal" style="position:relative;height:860px;margin-bottom:96px;">
       <div style="display:flex;align-items:center;justify-content:space-between;">
         <span style="font-family:'Inter Tight','Inter',Arial,sans-serif;font-size:30px;font-weight:500;color:#141414;white-space:nowrap;">А как это выглядит в жизни?</span>
         <span style="font-family:'Inter Tight','Inter',Arial,sans-serif;font-size:16px;font-weight:500;color:#141414;width:600px;">«Часто иду смотреть в тг или инст вещи, как они смотрятся в жизни»</span>
@@ -3512,10 +3575,10 @@ farfetch)</p>
           <img src="assets/images/storeez-iphone17-frame.png" alt="" style="position:absolute;left:-19.21px;top:-18.41px;width:360.172px;height:736.351px;max-width:none;display:block;">
         </div>
       </div>
-    </div>
+    </div></div></div>
 
     <!-- Нечего надеть — Figma 1778:15452, 1200×809px — infinite marquee -->
-    <div class="reveal" style="position:relative;height:809px;margin-bottom:96px;overflow:hidden;">
+    <div class="mobile-pan" tabindex="0" role="region" aria-label="Демонстрация решения"><p class="mobile-pan-hint">Листайте схему по горизонтали →</p><div class="mobile-canvas-width" style="--canvas-width:1200px;"><div class="mobile-canvas reveal" style="position:relative;height:809px;margin-bottom:96px;overflow:hidden;">
 
       <div style="display:flex;align-items:center;justify-content:space-between;">
         <span style="font-family:'Inter Tight','Inter',Arial,sans-serif;font-size:30px;font-weight:500;color:#141414;white-space:nowrap;">Нечего надеть</span>
@@ -3672,7 +3735,7 @@ farfetch)</p>
         </div>
       </div>
 
-    </div>
+    </div></div></div>
     <script>
     /* =====================================================================
        Нечего надеть — дискретные шаги с Gentle-easing (SMART_ANIMATE Figma)
@@ -3755,7 +3818,7 @@ farfetch)</p>
     </script>
 
     <!-- Зачем приложение? — Figma 1778:15454: 1200×867px, container x=40 -->
-    <div class="reveal" style="position:relative;height:867px;margin-bottom:96px;">
+    <div class="mobile-pan" tabindex="0" role="region" aria-label="Демонстрация решения"><p class="mobile-pan-hint">Листайте схему по горизонтали →</p><div class="mobile-canvas-width" style="--canvas-width:1200px;"><div class="mobile-canvas reveal" style="position:relative;height:867px;margin-bottom:96px;">
 
       <!-- Заголовок (1573:11177): y=0, height=38px -->
       <div style="display:flex;align-items:center;justify-content:space-between;">
@@ -3931,17 +3994,17 @@ farfetch)</p>
         <img src="assets/images/storeez-iphone17-frame.png" alt="" style="position:absolute;left:-19.23px;top:-18.43px;width:360.623px;height:737.273px;max-width:none;display:block;z-index:1;pointer-events:none;">
       </div><!-- конец правого телефона -->
 
-    </div><!-- конец секции Зачем приложение -->
+    </div></div></div><!-- конец секции Зачем приложение -->
 
     <!-- Как сидит? — Figma 1569:7855 -->
-    <div class="reveal" style="display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:61px;">
+    <div class="mobile-prose-row reveal" style="display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:61px;">
       <span style="font-family:'Inter Tight','Inter',Arial,sans-serif;font-size:30px;font-weight:500;color:#141414;white-space:nowrap;">Как сидит?</span>
       <span style="font-family:'Inter Tight','Inter',Arial,sans-serif;font-size:16px;font-weight:500;color:#141414;width:600px;">«Боюсь покупать цветные вещи. Их сложно сочетать между собой и мне может не подойти. Ведь много моделей смуглых»</span>
     </div>
 
     <!-- Как сидит? — 2 макета (модель С + модель М) — Figma 1569:8974 / 1569:8964 -->
     <!-- модель С: x=139 в родит. фрейме → 179px от левого края 1280px; модель М: x=739 → 779px; gap=278px -->
-    <div class="reveal" style="display:flex;justify-content:center;gap:278px;margin-bottom:96px;">
+    <div class="mobile-phone-pair reveal" style="display:flex;justify-content:center;gap:278px;margin-bottom:96px;">
       <!-- модель С -->
       <div style="position:relative;width:322px;height:700px;flex-shrink:0;">
         <div style="position:absolute;inset:0 0 0.07px 0;overflow:hidden;border-radius:38.448px;">
@@ -3973,7 +4036,7 @@ farfetch)</p>
     </div>
 
     <!-- Барьеры в онлайне — Figma 1570:9689 -->
-    <div class="reveal" style="position:relative;height:840px;margin-bottom:96px;">
+    <div class="mobile-pan" tabindex="0" role="region" aria-label="Демонстрация решения"><p class="mobile-pan-hint">Листайте схему по горизонтали →</p><div class="mobile-canvas-width" style="--canvas-width:1200px;"><div class="mobile-canvas reveal" style="position:relative;height:840px;margin-bottom:96px;">
       <div style="display:flex;align-items:center;justify-content:space-between;">
         <span style="font-family:'Inter Tight','Inter',Arial,sans-serif;font-size:30px;font-weight:500;color:#141414;white-space:nowrap;">Барьеры в онлайне</span>
         <span style="font-family:'Inter Tight','Inter',Arial,sans-serif;font-size:16px;font-weight:500;color:#141414;width:600px;">«Люблю 12 storeez, но не люблю доставку»</span>
@@ -3992,10 +4055,10 @@ farfetch)</p>
       <div style="position:absolute;left:221px;top:488px;width:400px;height:249px;box-shadow:-26.763px 145.772px 41.568px 0px rgba(138,138,138,0),-4.555px 23.346px 23.916px 0px rgba(138,138,138,0.09),-1.139px 5.694px 13.097px 0px rgba(138,138,138,0.1);">
         <img src="assets/images/storeez-barriers-order-card.png" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;">
       </div>
-    </div>
+    </div></div></div>
 
     <!-- Нет бесшовной коммуникации — Figma 1573:11344 -->
-    <div class="reveal" style="position:relative;height:840px;margin-bottom:0;">
+    <div class="mobile-pan" tabindex="0" role="region" aria-label="Демонстрация решения"><p class="mobile-pan-hint">Листайте схему по горизонтали →</p><div class="mobile-canvas-width" style="--canvas-width:1200px;"><div class="mobile-canvas reveal" style="position:relative;height:840px;margin-bottom:0;">
       <div style="display:flex;align-items:center;justify-content:space-between;">
         <span style="font-family:'Inter Tight','Inter',Arial,sans-serif;font-size:30px;font-weight:500;color:#141414;white-space:nowrap;">Нет бесшовной коммуникации</span>
         <span style="font-family:'Inter Tight','Inter',Arial,sans-serif;font-size:16px;font-weight:500;color:#141414;width:600px;">«Часто добавляю в корзину и показываю консультанту»</span>
@@ -4007,7 +4070,7 @@ farfetch)</p>
         </div>
         <img src="assets/images/storeez-iphone17-frame.png" alt="" style="position:absolute;left:-19.22px;top:-18.42px;width:360.448px;height:736.916px;max-width:none;display:block;z-index:1;pointer-events:none;">
       </div>
-    </div>
+    </div></div></div>
 
     </div></div><!-- /accordion-inner /accordion-body -->
 
