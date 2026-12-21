@@ -85,6 +85,11 @@
       transition: transform 0.3s ease;
     }
 
+    .nav.is-revealed { transform: translateY(0); pointer-events: auto; }
+    @media (hover: none) and (max-width: 768px) {
+      .nav:not(.is-revealed) { transform: translateY(-100%); pointer-events: none; }
+    }
+
     .nav-inner {
       max-width: var(--max-w);
       margin: 0 auto;
@@ -1646,12 +1651,9 @@
     /* ── MOBILE ── */
     @media (max-width: 768px) {
       :root { --pad: 20px; }
-      .nav-trigger { display: none; }
       .nav {
         right: auto;
         width: 100vw;
-        transform: none;
-        pointer-events: auto;
       }
       .nav-inner { padding: 10px var(--pad); }
       .nav__logo-text { font-size: 24px; }
@@ -4130,6 +4132,23 @@ farfetch)</p>
   const burger = document.getElementById('navBurger');
   const menu   = document.getElementById('mobileMenu');
   if (!burger || !menu) return;
+  const nav = document.querySelector('.nav');
+  const trigger = document.querySelector('.nav-trigger');
+  const touchNavigation = window.matchMedia('(hover: none) and (max-width: 768px)');
+  trigger.addEventListener('pointerdown', function (event) {
+    if (!touchNavigation.matches || event.pointerType === 'mouse') return;
+    nav.classList.toggle('is-revealed');
+  });
+  document.addEventListener('pointerdown', function (event) {
+    if (touchNavigation.matches && !menu.classList.contains('is-open') &&
+        !nav.contains(event.target) && !trigger.contains(event.target)) {
+      nav.classList.remove('is-revealed');
+    }
+  });
+  window.addEventListener('scroll', function () {
+    if (!menu.classList.contains('is-open')) nav.classList.remove('is-revealed');
+  }, { passive: true });
+
 
   function openMenu() {
     menu.classList.add('is-open');
@@ -4145,6 +4164,7 @@ farfetch)</p>
     burger.setAttribute('aria-expanded', 'false');
     burger.setAttribute('aria-label', 'Открыть меню');
     document.body.style.overflow = '';
+    nav.classList.remove('is-revealed');
   }
 
   burger.addEventListener('click', () => {
